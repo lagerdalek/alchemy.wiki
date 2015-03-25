@@ -6,4 +6,4 @@ It manages individual initialisation, population initialisation, selection, muta
 
 The code base contains (currently scant - will be updated) API documentation, and I shall be adding usage documentation here. (promise made 25 Mar 2015, don't prove me wrong, future me).
 
-All areas are covered by NUnit Unit Test
+All areas are covered by NUnit Unit Tests.
